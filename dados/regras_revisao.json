@@ -1,0 +1,310 @@
+{
+ "pt": [
+  [
+   "\\ba nível de\\b",
+   "«a nível de» é galicismo/modismo",
+   "no plano de, quanto a, em",
+   "media"
+  ],
+  [
+   "\\bem nível de\\b",
+   "«em nível de»: preferir forma direta",
+   "no âmbito de, quanto a",
+   "baixa"
+  ],
+  [
+   "\\bface a\\b",
+   "«face a» é galicismo",
+   "diante de, em face de, perante",
+   "media"
+  ],
+  [
+   "\\bé por isso que\\b",
+   "«é por isso que»: decalque do francês «c'est pour cela que»",
+   "por isso",
+   "baixa"
+  ],
+  [
+   "\\benquanto que\\b",
+   "«enquanto que»: o «que» é supérfluo",
+   "enquanto",
+   "media"
+  ],
+  [
+   "\\bde forma a\\b|\\bde maneira a\\b|\\bde modo a\\b",
+   "«de forma a + infinitivo» é galicismo",
+   "de forma que, para",
+   "media"
+  ],
+  [
+   "\\bao final do dia\\b",
+   "decalque de «at the end of the day»",
+   "afinal de contas, no fim das contas",
+   "media"
+  ],
+  [
+   "\\bendereç(ar|ou|ou-se|ando)\\b",
+   "«endereçar» (um problema) é anglicismo",
+   "tratar, enfrentar, resolver",
+   "media"
+  ],
+  [
+   "\\bassum(o|e|imos|iu|ir) que\\b",
+   "«assumir que» (to assume) é anglicismo",
+   "supor, presumir que",
+   "media"
+  ],
+  [
+   "\\bbaseado em\\b",
+   "preferir «com base em» quando adverbial",
+   "com base em",
+   "baixa"
+  ],
+  [
+   "\\bfaz(er|ia|em)? sentido\\b",
+   "«fazer sentido» é decalque (aceito no uso); forma castiça",
+   "ter sentido",
+   "baixa"
+  ],
+  [
+   "\\b(através|atravez) d[aoe]s?\\b(?! (paredes?|vidros?|portas?|janelas?|campos?|rios?|montes?|bosques?|desertos?))",
+   "«através de» com sentido de meio/instrumento é condenado",
+   "por meio de, por intermédio de, mediante",
+   "baixa"
+  ],
+  [
+   "\\b(tem|têm|tinha|tinham|teve|tiveram|ter|terá|teria) que\\b",
+   "obrigação: «ter de» + infinitivo",
+   "ter de",
+   "baixa"
+  ],
+  [
+   "\\bnão mais\\b",
+   "«não mais» temporal é galicismo (ne… plus)",
+   "já não",
+   "baixa"
+  ],
+  [
+   "\\bo mesmo\\b(?= (é|foi|será|disse|fez|tem|está|estava))",
+   "«o mesmo» como pronome é condenado",
+   "ele, este, o qual",
+   "media"
+  ],
+  [
+   "\\b(colocar|coloca|colocou) (a|uma) (questão|pergunta|problema)\\b",
+   "«colocar uma questão» é galicismo",
+   "levantar, propor, apresentar",
+   "media"
+  ],
+  [
+   "\\bse tratam de\\b",
+   "«tratar-se de» é impessoal: fica no singular",
+   "trata-se de",
+   "alta"
+  ],
+  [
+   "\\bhaviam\\b(?! (de|sido|feito|dito|chegado|visto|estado|ido|tido|posto|sido))",
+   "«haver» (existir) é impessoal: «havia»",
+   "havia",
+   "media"
+  ],
+  [
+   "\\bfazem (\\d+|dois|três|muitos|vários) (anos|dias|meses|séculos)\\b",
+   "«fazer» (tempo) é impessoal",
+   "faz … anos",
+   "alta"
+  ],
+  [
+   "\\bpara mim (fazer|ver|dizer|ler|ir|ser|ter|dar)\\b",
+   "sujeito de infinitivo: «para eu»",
+   "para eu",
+   "alta"
+  ],
+  [
+   "\\bentre eu e\\b|\\bentre tu e\\b",
+   "depois de preposição: «entre mim e», «entre ti e»",
+   "entre mim e",
+   "alta"
+  ],
+  [
+   "\\bagradec\\w+ (a|à) (Deus|ele|ela|vós|você)? ?por\\b",
+   "regência de «agradecer»: agradece-se algo a alguém",
+   "(conferir regência)",
+   "baixa"
+  ],
+  [
+   "\\bassistir o\\b|\\bassistiu o\\b|\\bassistimos o\\b",
+   "«assistir» (presenciar) pede «a»",
+   "assistir ao",
+   "alta"
+  ],
+  [
+   "\\bobedec\\w+ o\\b",
+   "«obedecer» pede «a»",
+   "obedecer ao",
+   "alta"
+  ],
+  [
+   "\\bvisa(r|va|m)? o\\b",
+   "«visar» (pretender) pede «a» na norma estrita",
+   "visar ao",
+   "baixa"
+  ],
+  [
+   "\\bprefer\\w+ mais\\b",
+   "«preferir mais» é pleonasmo",
+   "preferir",
+   "alta"
+  ],
+  [
+   "\\bprefer\\w+ [^.]{1,40}? do que\\b",
+   "«preferir A a B», não «do que»",
+   "preferir A a B",
+   "media"
+  ],
+  [
+   "\\bimplica em\\b",
+   "«implicar» (acarretar) é transitivo direto",
+   "implica",
+   "media"
+  ],
+  [
+   "\\bà partir\\b|\\bà (ele|ela|eles|elas|você|mim|ti|nós|vós)\\b|\\bà (fazer|ser|ver|dizer)\\b",
+   "crase indevida (antes de verbo ou pronome)",
+   "a",
+   "alta"
+  ],
+  [
+   "\\bà (cerca|medida em que)\\b",
+   "conferir crase/locução",
+   "à medida que / acerca de",
+   "media"
+  ],
+  [
+   "\\bna medida em que\\b",
+   "«na medida em que» (=porque) é galicismo moderno",
+   "porque, visto que; à medida que (proporção)",
+   "baixa"
+  ],
+  [
+   "\\bonde\\b(?= (se )?(diz|afirma|declara|explica|propõe))",
+   "«onde» só para lugar",
+   "em que, no qual",
+   "baixa"
+  ],
+  [
+   "^(Me|Te|Se|Lhe|Nos|Vos|Lhes|O|A|Os|As) (\\w+)",
+   "próclise no início de frase (norma culta: ênclise)",
+   "(ênclise)",
+   "media"
+  ],
+  [
+   "[.!?] (Me|Te|Se|Lhe|Nos|Vos|Lhes) \\w+",
+   "pronome átono após ponto (norma culta: ênclise)",
+   "(ênclise)",
+   "media"
+  ],
+  [
+   "\\bum outro\\b|\\buma outra\\b",
+   "«um outro» é galicismo frequente",
+   "outro",
+   "baixa"
+  ],
+  [
+   "\\bde mais a mais\\b",
+   "galicismo (de plus en plus)",
+   "cada vez mais",
+   "media"
+  ],
+  [
+   "\\bsob o ponto de vista\\b",
+   "«do ponto de vista» (não «sob»)",
+   "do ponto de vista",
+   "media"
+  ],
+  [
+   "\\bem vias de\\b",
+   "conferir: «em via de»",
+   "em via de",
+   "baixa"
+  ],
+  [
+   "\\bdetalhe\\b",
+   "«detalhe» é galicismo; castiço: pormenor",
+   "pormenor",
+   "baixa"
+  ],
+  [
+   "\\bchance(s)?\\b",
+   "«chance» é galicismo",
+   "oportunidade, possibilidade",
+   "baixa"
+  ],
+  [
+   "\\b(dom|padre|monsenhor|frei|madre) [A-ZÀ-Ú]\\w+",
+   "título eclesiástico antes do nome com maiúscula (padrão da casa)",
+   "Dom, Padre, Monsenhor…",
+   "baixa"
+  ]
+ ],
+ "fr": [
+  [
+   "\\bmalgré que\\b",
+   "«malgré que» é condenado pela norma",
+   "bien que, quoique",
+   "media"
+  ],
+  [
+   "\\bsuite à\\b",
+   "«suite à» é administrativo",
+   "à la suite de, après",
+   "baixa"
+  ],
+  [
+   "\\bpallier à\\b",
+   "«pallier» é transitivo direto",
+   "pallier quelque chose",
+   "alta"
+  ],
+  [
+   "\\bse rappeler de\\b",
+   "«se rappeler» é transitivo direto",
+   "se rappeler quelque chose",
+   "media"
+  ],
+  [
+   "\\bau niveau de\\b",
+   "modismo",
+   "quant à, en matière de",
+   "baixa"
+  ]
+ ],
+ "en": [
+  [
+   "\\bcould of\\b|\\bshould of\\b|\\bwould of\\b",
+   "erro: «could have»",
+   "could have",
+   "alta"
+  ],
+  [
+   "\\birregardless\\b",
+   "não padrão",
+   "regardless",
+   "media"
+  ]
+ ],
+ "de": [
+  [
+   "\\bwegen dem\\b",
+   "«wegen» rege genitivo na norma escrita",
+   "wegen des",
+   "baixa"
+  ],
+  [
+   "\\bmacht Sinn\\b",
+   "anglicismo («makes sense»)",
+   "ergibt Sinn, ist sinnvoll",
+   "baixa"
+  ]
+ ]
+}

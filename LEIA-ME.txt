@@ -1,0 +1,6 @@
+Verbum — versão web
+
+Ponha o conteúdo desta pasta em qualquer hospedagem com HTTPS (por exemplo, GitHub Pages) e abra o endereço
+no navegador do celular ou do computador. Use «Adicionar à tela inicial» / «Instalar app». Depois da primeira
+abertura, o modo «de bolso» funciona sem internet (OCR, limpeza, lacunas, revisão, EPUB).
+«Conectar ao computador» abre o Verbum do computador pelo endereço da rede (Configurações → Usar no celular).

@@ -1,0 +1,392 @@
+{
+ "fr-pt": [
+  [
+   "éventuellement",
+   "eventualmente",
+   "possivelmente, se for o caso"
+  ],
+  [
+   "assister à",
+   "assistir a (ajudar)",
+   "presenciar, estar presente a"
+  ],
+  [
+   "prétendre",
+   "pretender",
+   "afirmar, alegar"
+  ],
+  [
+   "la propreté",
+   "propriedade",
+   "limpeza"
+  ],
+  [
+   "rester",
+   "restar",
+   "ficar, permanecer"
+  ],
+  [
+   "supporter",
+   "suportar (apoiar)",
+   "tolerar, aguentar"
+  ],
+  [
+   "ignorer",
+   "ignorar (desprezar)",
+   "não saber, desconhecer"
+  ],
+  [
+   "achever",
+   "achar",
+   "terminar, acabar"
+  ],
+  [
+   "les parents",
+   "parentes",
+   "os pais"
+  ],
+  [
+   "large",
+   "largo",
+   "amplo, extenso"
+  ],
+  [
+   "sensible",
+   "sensível",
+   "perceptível, considerável (conforme o contexto)"
+  ],
+  [
+   "l'abbé",
+   "abade",
+   "padre (padre secular: «Padre X»)"
+  ],
+  [
+   "messe basse",
+   "missa baixa",
+   "Missa rezada"
+  ],
+  [
+   "le curé",
+   "cura",
+   "pároco"
+  ],
+  [
+   "la Fête-Dieu",
+   "festa de Deus",
+   "Corpus Christi"
+  ],
+  [
+   "la Sainte Vierge",
+   "Santa Virgem",
+   "Santíssima Virgem, Nossa Senhora"
+  ],
+  [
+   "fournir",
+   "fornir",
+   "fornecer"
+  ],
+  [
+   "exprès",
+   "expresso",
+   "de propósito"
+  ],
+  [
+   "la journée",
+   "jornada",
+   "o dia"
+  ],
+  [
+   "attendre",
+   "atender",
+   "esperar"
+  ],
+  [
+   "le collège",
+   "colégio (às vezes)",
+   "escola secundária; colégio (de cardeais)"
+  ],
+  [
+   "ordinaire",
+   "ordinário (pejorativo)",
+   "comum, habitual"
+  ]
+ ],
+ "en-pt": [
+  [
+   "actually",
+   "atualmente",
+   "na verdade, de fato"
+  ],
+  [
+   "eventually",
+   "eventualmente",
+   "por fim, afinal"
+  ],
+  [
+   "pretend",
+   "pretender",
+   "fingir"
+  ],
+  [
+   "realize",
+   "realizar",
+   "perceber, dar-se conta"
+  ],
+  [
+   "support",
+   "suportar",
+   "apoiar, sustentar"
+  ],
+  [
+   "assume",
+   "assumir",
+   "supor, presumir"
+  ],
+  [
+   "attend",
+   "atender",
+   "frequentar, assistir a"
+  ],
+  [
+   "sensible",
+   "sensível",
+   "sensato"
+  ],
+  [
+   "library",
+   "livraria",
+   "biblioteca"
+  ],
+  [
+   "parents",
+   "parentes",
+   "pais"
+  ],
+  [
+   "college",
+   "colégio",
+   "faculdade"
+  ],
+  [
+   "billion",
+   "bilião",
+   "bilhão"
+  ],
+  [
+   "Father",
+   "Pai",
+   "Padre (antes de nome)"
+  ],
+  [
+   "Society of St. Pius X",
+   "Sociedade",
+   "Fraternidade Sacerdotal São Pio X"
+  ],
+  [
+   "Low Mass",
+   "Missa baixa",
+   "Missa rezada"
+  ],
+  [
+   "push",
+   "puxar",
+   "empurrar"
+  ],
+  [
+   "exquisite",
+   "esquisito",
+   "requintado"
+  ],
+  [
+   "comprehensive",
+   "compreensivo",
+   "abrangente, completo"
+  ],
+  [
+   "intend",
+   "entender",
+   "pretender, ter a intenção"
+  ],
+  [
+   "lecture",
+   "leitura",
+   "palestra, conferência"
+  ],
+  [
+   "novel",
+   "novela",
+   "romance"
+  ],
+  [
+   "costume",
+   "costume",
+   "traje, fantasia"
+  ],
+  [
+   "data",
+   "data",
+   "dados"
+  ],
+  [
+   "fabric",
+   "fábrica",
+   "tecido"
+  ],
+  [
+   "resume",
+   "resumir",
+   "retomar"
+  ],
+  [
+   "anthem",
+   "antena",
+   "hino"
+  ]
+ ],
+ "de-pt": [
+  [
+   "eventuell",
+   "eventualmente",
+   "possivelmente"
+  ],
+  [
+   "also",
+   "também",
+   "portanto, então"
+  ],
+  [
+   "Gymnasium",
+   "ginásio",
+   "liceu, colégio secundário"
+  ],
+  [
+   "Konfession",
+   "confissão (sacramento)",
+   "confissão religiosa, denominação"
+  ],
+  [
+   "Pater",
+   "Pai",
+   "Padre (religioso)"
+  ],
+  [
+   "Priesterbruderschaft",
+   "Irmandade",
+   "Fraternidade Sacerdotal"
+  ],
+  [
+   "bekommen",
+   "—",
+   "receber"
+  ],
+  [
+   "Chef",
+   "chefe de cozinha",
+   "chefe"
+  ],
+  [
+   "Lehramt",
+   "—",
+   "Magistério"
+  ],
+  [
+   "Seelsorge",
+   "—",
+   "cura de almas, pastoral"
+  ],
+  [
+   "sensibel",
+   "sensível",
+   "sensível, delicado"
+  ],
+  [
+   "Kritik",
+   "crítica (só negativa)",
+   "crítica, análise"
+  ]
+ ],
+ "es-pt": [
+  [
+   "todavía",
+   "todavia",
+   "ainda"
+  ],
+  [
+   "exquisito",
+   "esquisito",
+   "delicioso, requintado"
+  ],
+  [
+   "embarazada",
+   "embaraçada",
+   "grávida"
+  ],
+  [
+   "largo",
+   "largo",
+   "comprido"
+  ],
+  [
+   "apellido",
+   "apelido",
+   "sobrenome"
+  ],
+  [
+   "oficina",
+   "oficina",
+   "escritório"
+  ],
+  [
+   "rato",
+   "rato",
+   "momento"
+  ],
+  [
+   "polvo",
+   "polvo",
+   "pó"
+  ],
+  [
+   "borracha",
+   "borracha",
+   "bêbada"
+  ]
+ ],
+ "it-pt": [
+  [
+   "guardare",
+   "guardar",
+   "olhar"
+  ],
+  [
+   "caldo",
+   "caldo",
+   "quente"
+  ],
+  [
+   "salire",
+   "sair",
+   "subir"
+  ],
+  [
+   "don",
+   "Dom",
+   "Padre (secular)"
+  ],
+  [
+   "parroco",
+   "—",
+   "pároco"
+  ],
+  [
+   "morbido",
+   "mórbido",
+   "macio"
+  ],
+  [
+   "burro",
+   "burro",
+   "manteiga"
+  ]
+ ]
+}

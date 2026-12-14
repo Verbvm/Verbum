@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verbum</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#5a1620">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-192.png">
+</head>
+<body>
+<header>
+  <div class="marca"><span class="cruz">✠</span> Verbum <small id="versao"></small></div>
+  <div id="sinais"></div>
+</header>
+<div class="corpo">
+  <aside>
+    <button class="primario largo" onclick="UI.novoProjeto()">+ Novo projeto</button>
+    <div id="lista-projetos"></div>
+    <hr>
+    <button class="largo discreto" onclick="UI.abrirConfig()">⚙ Configurações</button>
+    <button class="largo discreto" onclick="UI.abrirMemoria()">📚 Memória e glossário global</button>
+    <button class="largo discreto" onclick="UI.deBolso()">📱 De bolso (no aparelho)</button>
+  </aside>
+  <main id="principal">
+    <section class="boasvindas">
+      <h1>Tradução, revisão, edição e restauração de livros</h1>
+      <p>Crie um projeto, envie o livro (PDF, EPUB, DOCX, HTML, TXT, MD ou imagens digitalizadas) e siga as etapas:
+      <b>ler e limpar</b> → <b>lacunas</b> → <b>traduzir</b> → <b>revisar</b> → <b>exportar</b>.
+      Tudo roda neste computador; a internet, quando há, só é usada para consultar referências.</p>
+    </section>
+  </main>
+</div>
+<div id="modal" class="modal escondido" onclick="if(event.target===this)UI.fecharModal()"><div class="caixa" id="modal-caixa"></div></div>
+<div id="aviso" class="aviso escondido"></div>
+<script src="ponte.js"></script>
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/tesseract/tesseract.min.js"></script>
+<script src="app.js"></script>
+<script src="bolso.js"></script>
+</body>
+</html>
