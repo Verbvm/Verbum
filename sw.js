@@ -1,7 +1,7 @@
 // Service worker: guarda o aplicativo (interface, OCR, dados) para abrir sem internet.
 // As chamadas /api/ (o Verbum do computador) nunca vêm do cache.
-const VERSAO = "verbum-1.2.0";
-const ESSENCIAIS = ["./", "index.html", "estilo.css", "app.js", "bolso.js", "ponte.js", "manifest.webmanifest",
+const VERSAO = "verbum-2.0.0";
+const ESSENCIAIS = ["./", "index.html", "estilo.css", "app.js", "bolso.js", "ia.js", "agente.js", "livros.js", "ponte.js", "manifest.webmanifest",
   "vendor/jszip.min.js", "vendor/tesseract/tesseract.min.js", "vendor/tesseract/worker.min.js",
   "dados/regras_revisao.json", "dados/idiomatismos.json", "dados/falsos_amigos.json", "icones/icone-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(VERSAO).then(c => c.addAll(ESSENCIAIS)).then(() => self.skipWaiting())));

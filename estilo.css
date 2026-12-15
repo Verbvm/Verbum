@@ -54,3 +54,6 @@ body.modo-bolso main{max-width:1100px;margin:0 auto}
 [hidden]{display:none!important}
 @media (max-width:800px){main{padding:.8em}.abas button{padding:.4em .6em;font-size:.9em}h1{font-size:1.5em}
  header{padding:.5em .7em}.marca{font-size:1.15em}#sinais span{margin-left:.2em;font-size:.7em}.modal .caixa{width:96%;padding:1em}}
+
+.diario{padding:.35em 0;border-bottom:1px solid var(--linha);font-size:.92em}.diario a{color:var(--vinho)}
+details.cartao summary{cursor:pointer;color:var(--vinho)}

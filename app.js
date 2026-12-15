@@ -54,7 +54,13 @@ const UI = {
       return Bolso.abrir(true);
     }
     try { await this.sinais(); await this.listar(); }
-    catch (e) { avisar("O computador recusou o acesso: confira a chave."); this.conectar(); }
+    catch (e) { avisar("O computador recusou o acesso: confira a chave."); return this.conectar(); }
+    // a tela principal é a dos livros (o agente); os projetos do computador ficam a um toque
+    // (no APK, os livros moram na página embutida; aqui, aberto o computador, mostram-se os projetos dele)
+    if (!this._jaAbriu && location.hash !== "#projetos") {
+      this._jaAbriu = true;
+      if (window.App && location.hostname !== "verbum.local") this.projetos(); else Bolso.abrir(false);
+    }
   },
 
   conectar() {
@@ -77,6 +83,7 @@ const UI = {
     this.irAoComputador();
   },
   irAoComputador() { location.href = SRV.computador + "/?chave=" + encodeURIComponent(SRV.chave); },
+  projetos() { document.body.classList.remove("modo-bolso"); this._jaAbriu = true; this.listar(); $("#principal").innerHTML = '<section class="boasvindas"><h1>Projetos do computador</h1><p class="dica">Modo manual, com OCR e IA locais do computador. Escolha um projeto à esquerda ou crie um novo.</p></section>'; },
   deBolso() {
     // no APK, os cadernos de bolso moram na página embutida (outra origem): volta para ela
     if (window.App && location.hostname !== "verbum.local") location.href = APP_LOCAL + "#bolso";
